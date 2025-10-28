@@ -1,0 +1,111 @@
+<!--Abdul Rehman Sudais-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+    <!--For Styling-->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #d4e9ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        form {
+            background-color: #dddddd;
+            padding: 25px 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            width: 320px;
+        }
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        label {
+            display: block;
+            margin-top: 12px;
+            color: #333;
+        }
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+        input[type="radio"] {
+            width: auto;
+            margin-top: 0;
+            margin-right: 6px;
+        }
+        input[type="checkbox"] {
+            width: auto;
+            margin-top: 12px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 18px;
+            background-color: #007BFF;
+            color: white;
+            font-weight: bold;
+            border: none;
+            border-radius: 6px;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <form id="registrationForm" onsubmit="return validateForm()">
+        <h2>Registration Form</h2>
+
+        <label>First Name:</label>
+        <input type="text" id="firstName" onfocus="highlight(this)"><br>
+
+        <label>Last Name:</label>
+        <input type="text" id="lastName" onfocus="highlight(this)"><br>
+
+        <label>Email:</label>
+        <input type="email" id="email" onfocus="highlight(this)"><br>
+
+        <label>Password:</label>
+        <input type="password" id="password" onfocus="highlight(this)"><br>
+
+        <label>Confirm Password:</label>
+        <input type="password" id="confirmPassword" onfocus="highlight(this)"><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" id="dob" onfocus="highlight(this)"><br>
+
+        <label>Province:</label>
+        <select id="province" onfocus="highlight(this)">
+            <option value="">Select</option>
+            <option>KPK</option>
+            <option>Punjab</option>
+            <option>Sindh</option>
+            <option>Balochistan</option>
+        </select><br>
+
+        <label>Favorite Color:</label>
+        <input type="color" id="color" onfocus="highlight(this)"><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female<br>
+
+        <input type="checkbox" id="terms"> I agree to the terms and conditions<br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
